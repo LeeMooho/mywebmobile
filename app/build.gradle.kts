@@ -16,7 +16,7 @@ android {
         versionCode = 2
         versionName = "1.1.0"
         val apiBaseUrl = providers.gradleProperty("apiBaseUrl")
-            .orElse("http://www.mooho.shop:8080/").get()
+            .orElse("http://www.rone.top:8080/").get()
         val parsedUrl = URI(apiBaseUrl)
         require(parsedUrl.scheme in listOf("http", "https") && parsedUrl.host != null &&
             parsedUrl.userInfo == null && parsedUrl.query == null && parsedUrl.fragment == null &&
